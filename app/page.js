@@ -2,7 +2,7 @@
 
 function page() {
   return (
-    <div>hello</div>
+    <div>salom</div>
   )
 }
 
